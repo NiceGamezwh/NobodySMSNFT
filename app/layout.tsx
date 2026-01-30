@@ -13,9 +13,12 @@ const jetbrainsMono = JetBrains_Mono({ subsets: ["latin"], variable: '--font-mon
 
 export const metadata: Metadata = {
   title: 'NobodySMS | 每个普通人都是独一无二的',
-  description: 'Mint exclusive blind box NFTs on Sepolia testnet. Discover Common, Rare, and Legendary NFTs with Chainlink VRF randomness.',
-  keywords: ['NFT', 'Blind Box', 'Ethereum', 'Sepolia', 'Web3', 'Chainlink VRF', 'NobodySMS'],
-    generator: 'v0.app'
+  description: 'Mint exclusive blind box NFTs on Arbitrum. Discover Common, Rare, and Legendary NFTs with Chainlink VRF randomness.',
+  keywords: ['NFT', 'Blind Box', 'Arbitrum', 'Web3', 'Chainlink VRF', 'NobodySMS'],
+  icons: {
+    icon: '/images/logo.jpg',
+    apple: '/images/logo.jpg',
+  },
 }
 
 export const viewport: Viewport = {
